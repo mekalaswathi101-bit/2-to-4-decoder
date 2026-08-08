@@ -1,0 +1,1 @@
+iverilog -o decoder_sim src/decoder_2to4.v testbench/decoder_2to4_tb.v
